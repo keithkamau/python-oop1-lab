@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 class Coffee:
     def __init__(self, size, price):
         self.size = size
@@ -17,6 +15,6 @@ class Coffee:
             self._size = value
     
     def tip(self):
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price += 1
         return self.price
